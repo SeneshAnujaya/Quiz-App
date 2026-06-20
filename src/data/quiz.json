@@ -1,145 +1,125 @@
 {
   "title": "Yuthmi's Study Challenge",
   "questions": [
-    {
-      "id": 1,
-      "question": "What is the powerhouse of the cell?",
-      "options": ["Nucleus", "Mitochondria", "Ribosome", "Golgi apparatus"],
-      "correctAnswer": 1,
-      "explanation": "Mitochondria produce ATP through cellular respiration, earning them the nickname 'powerhouse of the cell.'"
-    },
-    {
-      "id": 2,
-      "question": "Which planet is known as the Red Planet?",
-      "options": ["Venus", "Jupiter", "Mars", "Saturn"],
-      "correctAnswer": 2,
-      "explanation": "Mars appears red due to iron oxide (rust) on its surface."
-    },
-    {
-      "id": 3,
-      "question": "What is the chemical symbol for gold?",
-      "options": ["Go", "Gd", "Au", "Ag"],
-      "correctAnswer": 2,
-      "explanation": "Au comes from the Latin word 'aurum,' meaning gold."
-    },
-    {
-      "id": 4,
-      "question": "Who wrote 'Pride and Prejudice'?",
-      "options": ["Charlotte Brontë", "Jane Austen", "Emily Dickinson", "Virginia Woolf"],
-      "correctAnswer": 1,
-      "explanation": "Jane Austen published this beloved novel in 1813."
-    },
-    {
-      "id": 5,
-      "question": "What is the largest organ in the human body?",
-      "options": ["Liver", "Brain", "Skin", "Heart"],
-      "correctAnswer": 2,
-      "explanation": "The skin protects the body and regulates temperature — it's your largest organ!"
-    },
-    {
-      "id": 6,
-      "question": "What is 15 × 8?",
-      "options": ["100", "110", "120", "130"],
-      "correctAnswer": 2,
-      "explanation": "15 × 8 = 120. Breaking it down: 10×8=80 and 5×8=40, so 80+40=120."
-    },
-    {
-      "id": 7,
-      "question": "Which gas do plants absorb from the atmosphere during photosynthesis?",
-      "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
-      "correctAnswer": 2,
-      "explanation": "Plants use CO₂ and sunlight to produce glucose and release oxygen."
-    },
-    {
-      "id": 8,
-      "question": "What is the capital of Japan?",
-      "options": ["Seoul", "Beijing", "Tokyo", "Bangkok"],
-      "correctAnswer": 2,
-      "explanation": "Tokyo is Japan's capital and one of the world's most vibrant cities."
-    },
-    {
-      "id": 9,
-      "question": "How many continents are there on Earth?",
-      "options": ["5", "6", "7", "8"],
-      "correctAnswer": 2,
-      "explanation": "The seven continents are Africa, Antarctica, Asia, Australia, Europe, North America, and South America."
-    },
-    {
-      "id": 10,
-      "question": "What is the speed of light in a vacuum (approximately)?",
-      "options": ["300,000 km/s", "150,000 km/s", "30,000 km/s", "3,000 km/s"],
-      "correctAnswer": 0,
-      "explanation": "Light travels at roughly 299,792 km/s — often rounded to 300,000 km/s."
-    },
-    {
-      "id": 11,
-      "question": "Which element has the atomic number 1?",
-      "options": ["Helium", "Hydrogen", "Lithium", "Carbon"],
-      "correctAnswer": 1,
-      "explanation": "Hydrogen is the lightest and most abundant element in the universe."
-    },
-    {
-      "id": 12,
-      "question": "What year did World War II end?",
-      "options": ["1943", "1944", "1945", "1946"],
-      "correctAnswer": 2,
-      "explanation": "WWII ended in 1945 with the surrender of Japan in September."
-    },
-    {
-      "id": 13,
-      "question": "What is the square root of 144?",
-      "options": ["10", "11", "12", "14"],
-      "correctAnswer": 2,
-      "explanation": "12 × 12 = 144, so √144 = 12."
-    },
-    {
-      "id": 14,
-      "question": "Which ocean is the largest?",
-      "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
-      "correctAnswer": 3,
-      "explanation": "The Pacific Ocean covers more area than all land on Earth combined."
-    },
-    {
-      "id": 15,
-      "question": "What is the main function of red blood cells?",
-      "options": ["Fight infection", "Carry oxygen", "Clot blood", "Produce hormones"],
-      "correctAnswer": 1,
-      "explanation": "Red blood cells contain hemoglobin, which transports oxygen throughout the body."
-    },
-    {
-      "id": 16,
-      "question": "Who painted the Mona Lisa?",
-      "options": ["Michelangelo", "Leonardo da Vinci", "Raphael", "Donatello"],
-      "correctAnswer": 1,
-      "explanation": "Leonardo da Vinci painted the Mona Lisa between 1503 and 1519."
-    },
-    {
-      "id": 17,
-      "question": "What is H₂O commonly known as?",
-      "options": ["Salt", "Water", "Hydrogen peroxide", "Oxygen"],
-      "correctAnswer": 1,
-      "explanation": "H₂O is the chemical formula for water — two hydrogen atoms and one oxygen atom."
-    },
-    {
-      "id": 18,
-      "question": "Which country is home to the Great Barrier Reef?",
-      "options": ["Indonesia", "Australia", "Philippines", "Brazil"],
-      "correctAnswer": 1,
-      "explanation": "The Great Barrier Reef stretches over 2,300 km along Australia's northeast coast."
-    },
-    {
-      "id": 19,
-      "question": "What is the smallest prime number?",
-      "options": ["0", "1", "2", "3"],
-      "correctAnswer": 2,
-      "explanation": "2 is the only even prime number and the smallest prime."
-    },
-    {
-      "id": 20,
-      "question": "Which part of the brain controls balance and coordination?",
-      "options": ["Cerebrum", "Cerebellum", "Brain stem", "Hypothalamus"],
-      "correctAnswer": 1,
-      "explanation": "The cerebellum fine-tunes motor movements and helps maintain balance."
-    }
-  ]
+  {
+    "id": 1,
+    "question": "What is Senesh's secret superpower?",
+    "options": [
+      "Coding all night",
+      "Making his princess smile",
+      "Drinking endless coffee",
+      "Breaking production"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The correct answer is making his princess smile. Everything else is just a side quest. ❤️"
+  },
+  {
+    "id": 2,
+    "question": "If Senesh receives a message from his princess, what happens next?",
+    "options": [
+      "Replies in 3 business days",
+      "Forgets to answer",
+      "Smiles like an idiot instantly",
+      "Throws phone away"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Princess messages have a 100% smile-rate effect on Senesh. 👑💕"
+  },
+  {
+    "id": 3,
+    "question": "What is Senesh's favorite notification?",
+    "options": [
+      "Bank deposit",
+      "GitHub stars",
+      "Food delivery update",
+      "A text from his princess"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Nothing beats seeing a message from the person he adores. 💌"
+  },
+  {
+    "id": 4,
+    "question": "Which kingdom does Senesh proudly belong to?",
+    "options": [
+      "Bug Kingdom",
+      "Coffee Empire",
+      "Princess Yuthmi's Heart Kingdom",
+      "React Republic"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Senesh is a loyal citizen of Princess Yuthmi's Heart Kingdom. 👑❤️"
+  },
+  {
+    "id": 5,
+    "question": "What should Senesh do when his princess says she's sad?",
+    "options": [
+      "Ignore it",
+      "Send a meme",
+      "Be there for her and make her smile",
+      "Go play games"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A true prince always tries to make his princess feel loved and supported. 🌸"
+  },
+  {
+    "id": 6,
+    "question": "What is Senesh's biggest weakness?",
+    "options": [
+      "JavaScript errors",
+      "Low battery",
+      "His princess saying 'I miss you'",
+      "Rainy weather"
+    ],
+    "correctAnswer": 2,
+    "explanation": "One 'I miss you' message and Senesh's defenses are gone. 💘"
+  },
+  {
+    "id": 7,
+    "question": "What would Senesh choose?",
+    "options": [
+      "Unlimited money",
+      "Unlimited pizza",
+      "Unlimited bugs to fix",
+      "Unlimited happy moments with his princess"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Happy memories together are worth more than all the treasure in the world. ✨"
+  },
+  {
+    "id": 8,
+    "question": "What is the cutest title for Yuthmi?",
+    "options": [
+      "CEO",
+      "Manager",
+      "Princess",
+      "Database Administrator"
+    ],
+    "correctAnswer": 2,
+    "explanation": "She is the princess of this story and the queen of Senesh's heart. 👑💕"
+  },
+  {
+    "id": 9,
+    "question": "If Senesh and his princess get lost, what should they follow?",
+    "options": [
+      "Google Maps",
+      "A treasure map",
+      "Random strangers",
+      "Their hearts"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The journey is easy when they stay together. ❤️"
+  },
+  {
+    "id": 10,
+    "question": "What is the final answer to every quiz question about Senesh and Yuthmi?",
+    "options": [
+      "42",
+      "More coffee",
+      "Love and laughter together",
+      "Restart the quiz"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The answer is always love, laughter, and making memories together. 💖✨"
+  }
+]
 }
